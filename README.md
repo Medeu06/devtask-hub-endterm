@@ -1,8 +1,6 @@
 # DevTask Hub — Engineering Sprint & Release Orchestrator (End-Term Project)
 
 **Student:** Medeu Seidali  
-**Live App:** [https://YOUR-VERCEL-APP.vercel.app](https://YOUR-VERCEL-APP.vercel.app)  
-**GitHub Repo:** [https://github.com/Medeu06/devtask-hub-endterm](https://github.com/Medeu06/devtask-hub-endterm)
 
 ---
 
@@ -62,12 +60,3 @@ All persistence and data transformations are isolated inside `src/services/` (ze
   - `usePWA`: Handles Service Worker lifecycle, update prompts, installation prompt, and online/offline events.
 
 ---
-
-## Setup & Local Run
-
-```bash
-git clone [https://github.com/Medeu06/devtask-hub-endterm.git](https://github.com/Medeu06/devtask-hub-endterm.git)
-cd devtask-hub-endterm
-cp .env.example .env.local
-npm install
-npm run dev
